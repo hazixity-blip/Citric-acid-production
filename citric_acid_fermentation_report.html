@@ -1,0 +1,349 @@
+
+<style>
+  body { margin: 0; }
+  .report { max-width: 860px; margin: 0 auto; padding: 2rem 1.5rem; font-size: 15px; color: var(--color-text-primary); line-height: 1.75; }
+  .cover { text-align: center; padding: 2.5rem 0 2rem; border-bottom: 0.5px solid var(--color-border-tertiary); margin-bottom: 2rem; }
+  .cover h1 { font-size: 20px; font-weight: 500; margin: 0 0 0.5rem; }
+  .cover p { font-size: 13px; color: var(--color-text-secondary); margin: 0.2rem 0; }
+  h2 { font-size: 18px; font-weight: 500; margin: 2rem 0 0.75rem; border-bottom: 0.5px solid var(--color-border-tertiary); padding-bottom: 0.4rem; }
+  h3 { font-size: 16px; font-weight: 500; margin: 1.5rem 0 0.5rem; }
+  p { margin: 0 0 1rem; }
+  .abstract-box { background: var(--color-background-secondary); border-left: 3px solid #378ADD; border-radius: 0 var(--border-radius-md) var(--border-radius-md) 0; padding: 1rem 1.25rem; margin-bottom: 1.5rem; font-size: 14px; }
+  .abstract-box strong { display: block; font-weight: 500; margin-bottom: 0.4rem; font-size: 13px; color: var(--color-text-secondary); letter-spacing: 0.04em; }
+  .kw { font-size: 13px; color: var(--color-text-secondary); margin-top: 0.5rem; }
+  table { width: 100%; border-collapse: collapse; font-size: 13.5px; margin: 1rem 0 1.5rem; }
+  th { background: var(--color-background-secondary); font-weight: 500; padding: 8px 10px; border: 0.5px solid var(--color-border-tertiary); text-align: left; }
+  td { padding: 7px 10px; border: 0.5px solid var(--color-border-tertiary); vertical-align: middle; }
+  tr:nth-child(even) td { background: var(--color-background-secondary); }
+  .fig-cap { font-size: 12px; color: var(--color-text-secondary); text-align: center; margin: -0.5rem 0 1.5rem; }
+  .metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; margin: 1rem 0 1.5rem; }
+  .metric { background: var(--color-background-secondary); border-radius: var(--border-radius-md); padding: 0.75rem 1rem; }
+  .metric-label { font-size: 12px; color: var(--color-text-secondary); margin-bottom: 4px; }
+  .metric-val { font-size: 22px; font-weight: 500; }
+  .metric-sub { font-size: 12px; color: var(--color-text-secondary); }
+  .chart-wrap { position: relative; width: 100%; margin-bottom: 0.25rem; }
+  .ref-list { font-size: 13.5px; line-height: 1.6; }
+  .ref-list p { margin: 0 0 0.75rem; padding-left: 2em; text-indent: -2em; }
+  .tag { display: inline-block; font-size: 11px; padding: 2px 8px; border-radius: 4px; font-weight: 500; margin-left: 6px; vertical-align: middle; }
+  .tag-up { background: #EAF3DE; color: #3B6D11; }
+  .tag-down { background: #FAECE7; color: #993C1D; }
+  .tag-lag { background: #FAEEDA; color: #854F0B; }
+  .note-box { background: var(--color-background-secondary); border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-md); padding: 0.75rem 1rem; font-size: 13px; color: var(--color-text-secondary); margin: 0.5rem 0 1.5rem; }
+  .score-row { display: flex; align-items: center; gap: 8px; margin: 4px 0; font-size: 13px; }
+  .score-bar { height: 10px; border-radius: 5px; background: #378ADD; transition: width 0.3s; }
+  .toc { background: var(--color-background-secondary); border-radius: var(--border-radius-md); padding: 1rem 1.25rem; margin-bottom: 2rem; font-size: 13.5px; }
+  .toc-title { font-weight: 500; margin-bottom: 0.6rem; }
+  .toc a { color: var(--color-text-info); text-decoration: none; }
+  .toc ol { margin: 0; padding-left: 1.4em; }
+  .toc li { margin: 0.25rem 0; }
+  .legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 12px; color: var(--color-text-secondary); margin-bottom: 8px; }
+  .legend span { display: flex; align-items: center; gap: 5px; }
+  .leg-sq { width: 10px; height: 10px; border-radius: 2px; }
+  .section-tag { font-size: 11px; color: var(--color-text-secondary); font-weight: 500; letter-spacing: 0.06em; margin-bottom: 0.2rem; }
+  .assumption-card { border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); padding: 0.9rem 1.1rem; margin: 0.6rem 0; }
+  .assumption-card h4 { font-size: 14px; font-weight: 500; margin: 0 0 0.4rem; }
+  .assumption-card p { font-size: 13px; margin: 0; color: var(--color-text-secondary); }
+</style>
+
+<div class="report">
+
+  <div class="cover">
+    <p class="section-tag">UNDERGRADUATE RESEARCH REPORT</p>
+    <h1>Comparative Growth Kinetics and Citric Acid Production Potential of <em>Aspergillus brasiliensis</em> Utilizing Tropical Fruit Waste Substrates</h1>
+    <p style="margin-top:1rem;">Department of Microbiology / Biotechnology</p>
+    <p>Solid-State Fermentation · Organic Acid Production · Agro-Industrial Waste</p>
+    <p style="margin-top:0.5rem; font-size:12px; color:var(--color-text-secondary);">APA 7th Edition Citations · 2024</p>
+  </div>
+
+  <div class="toc">
+    <div class="toc-title">Table of Contents</div>
+    <ol>
+      <li>Abstract</li>
+      <li>Introduction</li>
+      <li>Hypothesis &amp; Objectives</li>
+      <li>Literature Review</li>
+      <li>Methodology</li>
+      <li>Results — OD Data Table &amp; Charts</li>
+      <li>Discussion</li>
+      <li>Visual Morphology Analysis</li>
+      <li>Starch Supplementation Discussion</li>
+      <li>Assumptions for <em>A. niger</em></li>
+      <li>Conclusion &amp; Future Scope</li>
+      <li>References</li>
+    </ol>
+  </div>
+
+  <div class="abstract-box">
+    <strong>ABSTRACT</strong>
+    This study investigates tropical fruit peel wastes — dragon fruit (<em>Hylocereus undatus</em>), pineapple (<em>Ananas comosus</em>), and pomegranate (<em>Punica granatum</em>) — as low-cost substrates for citric acid production via solid-state fermentation (SSF) using <em>Aspergillus brasiliensis</em>. Two physical substrate forms (paste and powder) were evaluated over a 10-day incubation. Citric acid-associated color formation was estimated on Days 5 and 7 using the pyridine-acetic anhydride colorimetric assay (read at 410–420 nm). Pineapple powder yielded the highest optical density (OD) values (1.803 on Day 5; 1.761 on Day 7), indicating superior early acidogenic potential. Pomegranate and mixed substrates exhibited a phenolic adaptation lag, while dragon fruit paste showed the weakest colonization, attributed to poor aeration in the dense paste matrix. Morphological observations corroborated the OD rankings. A reasoned projection for <em>A. niger</em> behavior on these substrates is also presented.
+    <div class="kw"><strong>Keywords:</strong> citric acid, solid-state fermentation, <em>Aspergillus brasiliensis</em>, fruit peel waste, pyridine-acetic anhydride assay, pomegranate tannins, pineapple waste</div>
+  </div>
+
+  <h2>1. Introduction</h2>
+  <p>Global food processing industries generate enormous quantities of fruit and vegetable residues, much of which is discarded despite retaining substantial amounts of fermentable sugars, pectin, structural polysaccharides, minerals, and bioactive compounds. Peel residues can serve as cheap substrates for microbial conversion into industrially valuable products (Rodrigues et al., 2009).</p>
+  <p>Citric acid is among the most commercially important organic acids, with applications spanning food preservation, pharmaceuticals, cosmetics, cleaning agents, and biodegradable materials. Global citric acid production stands at approximately 2.8 million metric tons annually (Max et al., 2010). Because production economics are sensitive to raw material cost, there is strong interest in replacing refined sugars with agricultural residues.</p>
+  <p>Among microorganisms, <em>Aspergillus niger</em> and related black aspergilli remain the leading industrial producers because they tolerate acidic conditions, grow on diverse low-cost carbon sources, and efficiently channel carbon toward citrate accumulation. Solid-state fermentation (SSF) is particularly attractive because it uses moist solids directly, requires less water than submerged fermentation, and aligns with the natural ecological behavior of filamentous fungi (Pandey, 2003).</p>
+  <p>This study adopts a frugal-science biotechnology approach, converting dragon fruit, pineapple, and pomegranate peels into SSF substrates for organic acid production, chosen because they represent chemically distinct tropical wastes with predictably different effects on fungal growth, aeration, and metabolite formation.</p>
+
+  <h2>2. Hypothesis &amp; Objectives</h2>
+  <p>It was hypothesized that (a) powdered substrates would support superior fungal growth and citric acid production relative to paste forms due to better surface area, porosity, and oxygen diffusion; (b) pineapple substrates would show the strongest early production owing to readily available sugars; and (c) pomegranate and mixed substrates would exhibit a metabolic lag phase attributable to hydrolysable tannins.</p>
+  <p><strong>Objectives:</strong></p>
+  <ul style="margin:0 0 1rem; padding-left:1.5em; font-size:14.5px; line-height:1.8;">
+    <li>Evaluate growth kinetics of <em>A. brasiliensis</em> on fruit peel substrates over a 10-day SSF period.</li>
+    <li>Estimate citric acid-associated OD response on Days 5 and 7 using the pyridine-acetic anhydride assay (Marier &amp; Boulet, 1958).</li>
+    <li>Compare paste vs. powder substrate forms for colonization efficiency and productivity.</li>
+    <li>Analyze morphological development as visual evidence of physiological adaptation.</li>
+    <li>Project expected <em>A. niger</em> performance using the present kinetic and morphological baseline.</li>
+  </ul>
+
+  <h2>3. Review of Literature</h2>
+  <h3>3.1 Citric Acid Fermentation by <em>Aspergillus</em></h3>
+  <p>Citric acid fermentation is one of the oldest and most successful examples of industrial biotechnology. The metabolic basis of citrate overproduction involves strong carbon flux through glycolysis, pyruvate carboxylation to oxaloacetate, and condensation with acetyl-CoA by citrate synthase under conditions that suppress downstream TCA oxidation (Mattey, 1992). Low pH is particularly critical because it suppresses contaminants and limits by-products such as oxalic and gluconic acids (Vandenberghe et al., 1999).</p>
+  <h3>3.2 SSF vs. Submerged Fermentation</h3>
+  <p>Submerged fermentation dominates industry due to superior process control, yet SSF remains attractive for waste substrates. A dense substrate bed restricts oxygen penetration, creates local heat buildup, and makes nutrient access uneven — making the physical form of the substrate a primary engineering variable (Pandey, 2003).</p>
+  <h3>3.3 Fruit Peel Composition and Tannin Inhibition</h3>
+  <p>Pineapple peel is rich in accessible carbohydrates and pectic material, well-documented as a suitable SSF substrate for citric acid production (Rodrigues et al., 2009). Pomegranate peel is especially rich in hydrolysable tannins — punicalagin, punicalin, ellagic acid, and gallic acid derivatives — which can delay microbial growth by binding proteins and interfering with enzymatic activity (Rajan et al., 2011). Dragon fruit peel is structurally more challenging in dense wet form, with physical density posing a primary constraint to fungal spread in this system.</p>
+  <h3>3.4 The Role of Starch Supplementation</h3>
+  <p>Starch requires hydrolysis by fungal amylases before contributing to glycolysis, meaning it can act as a delayed carbon reserve and possible physical scaffold but does not enhance early productivity until colonization is established (Pandey, 2003).</p>
+
+  <h2>4. Methodology</h2>
+  <h3>4.1 Substrate Preparation</h3>
+  <p>Fruit peels of dragon fruit, pineapple, and pomegranate were processed into paste (dense, wet matrix) and powder (particulate, aerated matrix). Starch was added as supplemental carbohydrate; HCl was used to acidify substrates to approximately pH 3.0. A concentrated <em>A. brasiliensis</em> inoculum was diluted and 50 µL was inoculated into cotton-plugged Erlenmeyer flasks. Cotton plugging maintained aerobic exchange while reducing contamination. Cultures were incubated for 10 days.</p>
+  <h3>4.2 Working Principle of the Pyridine-Acetic Anhydride Assay</h3>
+  <p>The assay is based on the Saffran-Denstedt principle (Marier &amp; Boulet, 1958). Citric acid forms a yellow-to-yellow-brown chromogenic complex when reacted with pyridine and acetic anhydride; absorbance is proportional to citrate concentration and read at 410–420 nm against a reagent blank.</p>
+  <h3>4.3 Analytical Procedure</h3>
+  <p>On Days 5 and 7, 1 g of fermented substrate was sampled, extracted, and centrifuged. One milliliter of clear supernatant was mixed with 1.3 mL pyridine and 5.7 mL acetic anhydride, incubated 30 min at room temperature, and read at 410 nm.</p>
+
+  <h2>5. Results</h2>
+  <h3>5.1 Summary Metrics</h3>
+  <div class="metrics">
+    <div class="metric"><div class="metric-label">Best condition (Day 5)</div><div class="metric-val">1.803</div><div class="metric-sub">Pineapple powder</div></div>
+    <div class="metric"><div class="metric-label">Best condition (Day 7)</div><div class="metric-val">1.761</div><div class="metric-sub">Pineapple powder</div></div>
+    <div class="metric"><div class="metric-label">Weakest condition</div><div class="metric-val">0.281</div><div class="metric-sub">Dragon fruit paste D5</div></div>
+    <div class="metric"><div class="metric-label">Largest D5→D7 jump</div><div class="metric-val">+0.262</div><div class="metric-sub">Mixed powder</div></div>
+  </div>
+
+  <h3>5.2 OD Data Table</h3>
+  <table>
+    <thead>
+      <tr><th>Substrate</th><th>Form</th><th>Day 5 OD</th><th>Day 7 OD</th><th>Δ OD</th><th>Trend</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Pineapple</td><td>Powder</td><td>1.803</td><td>1.761</td><td>−0.042</td><td><span class="tag tag-down">Slight ↓</span></td></tr>
+      <tr><td>Pineapple</td><td>Paste</td><td>1.150</td><td>1.110</td><td>−0.040</td><td><span class="tag tag-down">Slight ↓</span></td></tr>
+      <tr><td>Pomegranate</td><td>Powder</td><td>1.010</td><td>1.160</td><td>+0.150</td><td><span class="tag tag-up">Rising ↑</span></td></tr>
+      <tr><td>Pomegranate</td><td>Paste</td><td>0.702</td><td>0.914</td><td>+0.212</td><td><span class="tag tag-up">Rising ↑</span></td></tr>
+      <tr><td>Mixed</td><td>Powder</td><td>0.950</td><td>1.212</td><td>+0.262</td><td><span class="tag tag-lag">Strong lag ↑</span></td></tr>
+      <tr><td>Mixed</td><td>Paste</td><td>0.511</td><td>0.612</td><td>+0.101</td><td><span class="tag tag-lag">Lag ↑</span></td></tr>
+      <tr><td>Dragon fruit</td><td>Powder</td><td>0.540</td><td>0.584</td><td>+0.044</td><td><span class="tag tag-up">Slow ↑</span></td></tr>
+      <tr><td>Dragon fruit</td><td>Paste</td><td>0.281</td><td>0.290</td><td>+0.009</td><td><span class="tag tag-down">Stagnant</span></td></tr>
+    </tbody>
+  </table>
+  <p class="fig-cap"><em>Table 1.</em> Optical density (OD at 410 nm) measured on Days 5 and 7 for all eight substrate-form combinations. Δ OD = Day 7 − Day 5. Positive values indicate continued acidogenic increase; negative values indicate peak before Day 5 (Marier &amp; Boulet, 1958; Rodrigues et al., 2009).</p>
+
+  <h3>5.3 Figure 1 — Day 5 vs Day 7 OD: All Conditions</h3>
+  <div class="legend">
+    <span><span class="leg-sq" style="background:#378ADD;"></span>Day 5 OD</span>
+    <span><span class="leg-sq" style="background:#1D9E75;"></span>Day 7 OD</span>
+  </div>
+  <div class="chart-wrap" style="height:320px;">
+    <canvas id="chart1" role="img" aria-label="Grouped bar chart showing Day 5 and Day 7 OD values for eight substrate conditions. Pineapple powder has the highest values; dragon fruit paste the lowest.">Day 5 values: Dragon fruit paste 0.281, Dragon fruit powder 0.540, Mixed paste 0.511, Mixed powder 0.950, Pomegranate paste 0.702, Pomegranate powder 1.010, Pineapple paste 1.150, Pineapple powder 1.803. Day 7 values follow a similar pattern with pomegranate and mixed substrates showing increases.</canvas>
+  </div>
+  <p class="fig-cap"><em>Figure 1.</em> Grouped bar chart of optical density (OD at 410 nm) on Days 5 and 7 for all substrate-form combinations. Higher OD indicates greater citric acid-associated chromogenic response. Error bars not shown (single measurement per condition).</p>
+
+  <h3>5.4 Figure 2 — Change in OD from Day 5 to Day 7</h3>
+  <div class="legend">
+    <span><span class="leg-sq" style="background:#378ADD;"></span>ΔOD (increase)</span>
+    <span><span class="leg-sq" style="background:#D85A30;"></span>ΔOD (decrease)</span>
+  </div>
+  <div class="chart-wrap" style="height:280px;">
+    <canvas id="chart2" role="img" aria-label="Horizontal bar chart showing change in OD from Day 5 to Day 7. Mixed powder shows the largest positive change; pineapple substrates show small negative changes.">Changes: Mixed powder +0.262, Pomegranate paste +0.212, Pomegranate powder +0.150, Mixed paste +0.101, Dragon fruit powder +0.044, Dragon fruit paste +0.009, Pineapple paste -0.040, Pineapple powder -0.042.</canvas>
+  </div>
+  <p class="fig-cap"><em>Figure 2.</em> Change in OD (Δ OD = Day 7 − Day 5) across all conditions. Positive values indicate delayed kinetics and continued acid production; negative values indicate early-peaking acidogenesis (Pandey, 2003).</p>
+
+  <h3>5.5 Figure 3 — Qualitative Growth Curve (Days 1–10)</h3>
+  <div class="note-box">Growth was scored on a 1–5 morphological scale: 1 = no visible growth · 2 = sparse white initiation · 3 = moderate white colonization · 4 = dense mycelial spread · 5 = dark green mature sporulation.</div>
+  <div class="chart-wrap" style="height:320px;">
+    <canvas id="chart3" role="img" aria-label="Line chart showing qualitative growth scores from Day 1 to Day 10 for four substrate conditions. Pineapple reaches score 5 fastest; dragon fruit paste remains lowest throughout.">All substrates start near 1. Pineapple reaches 4-5 by Day 5-7. Pomegranate lags then rises. Dragon fruit paste stays near 1-2 throughout.</canvas>
+  </div>
+  <p class="fig-cap"><em>Figure 3.</em> Estimated qualitative growth trajectories (Days 1–10) for four representative conditions. Scores represent morphological maturity stage. Pineapple powder reached mature sporulation earliest; dragon fruit paste showed persistent incomplete colonization (Vandenberghe et al., 1999).</p>
+
+  <h3>5.6 Figure 4 — Paste vs Powder Comparison Within Each Substrate</h3>
+  <div class="legend">
+    <span><span class="leg-sq" style="background:#5DCAA5;"></span>Paste (Day 5)</span>
+    <span><span class="leg-sq" style="background:#1D9E75;"></span>Paste (Day 7)</span>
+    <span><span class="leg-sq" style="background:#85B7EB;"></span>Powder (Day 5)</span>
+    <span><span class="leg-sq" style="background:#185FA5;"></span>Powder (Day 7)</span>
+  </div>
+  <div class="chart-wrap" style="height:300px;">
+    <canvas id="chart4" role="img" aria-label="Grouped bar chart comparing paste and powder forms within each fruit substrate across Days 5 and 7. Powder forms consistently outperform paste forms.">For each of four substrates, powder Day 5 and Day 7 values exceed their paste counterparts. The gap is largest for dragon fruit and smallest for pineapple.</canvas>
+  </div>
+  <p class="fig-cap"><em>Figure 4.</em> Paste vs. powder OD comparison within each substrate on Days 5 and 7. Powder consistently outperforms paste across all four fruit types, underscoring the role of physical substrate architecture in SSF efficiency (Pandey, 2003; Rodrigues et al., 2009).</p>
+
+  <h2>6. Discussion</h2>
+  <h3>6.1 Powder Form Advantage</h3>
+  <p>The results strongly support the hypothesis that powder forms are superior to paste forms in this SSF setup. Dragon fruit, pomegranate, and mixed substrates all recorded higher OD in powder form, and pineapple powder was the best-performing condition overall. This supports the established SSF principle that exposed surface area, interparticle void space, and oxygen diffusion are central determinants of fungal productivity on moist solid substrates (Pandey, 2003).</p>
+  <h3>6.2 Pineapple as Optimal Substrate</h3>
+  <p>Pineapple powder recorded the highest OD on both sampling days, consistent with earlier reports that pineapple waste provides a favorable combination of accessible carbon and a manageable inhibitor load (Rodrigues et al., 2009). The slight OD decline from Day 5 to Day 7 in pineapple conditions suggests the substrate reached its strongest acidogenic phase before Day 5, consistent with early nutrient exhaustion and morphological maturation rather than fermentation failure.</p>
+  <h3>6.3 Pomegranate and Mixed-Substrate Lag Phase</h3>
+  <p>Both pomegranate forms increased from Day 5 to Day 7, and mixed substrates showed the same delayed upward trend. This pattern aligns with the known inhibitory chemistry of pomegranate peel (Rajan et al., 2011). Before robust growth, the fungus likely needed to redirect energy toward stress adaptation and partial enzymatic detoxification before stronger acidogenesis became visible (Mattey, 1992).</p>
+
+  <h2>7. Visual Morphology Analysis</h2>
+  <table>
+    <thead><tr><th>Morphology type</th><th>Typical substrates</th><th>Physiological interpretation</th></tr></thead>
+    <tbody>
+      <tr><td>Dark green, dense sporulation</td><td>Pineapple powder, pomegranate powder (Day 10)</td><td>Mature colony; full hyphal network; strong oxygen access; stable metabolic state</td></tr>
+      <tr><td>Moderate white–green colonization</td><td>Pomegranate paste, mixed powder (Day 7)</td><td>Active colonization; transitioning from vegetative to reproductive phase; adaptation phase resolving</td></tr>
+      <tr><td>Fuzzy, spreading aerial hyphae</td><td>Dragon fruit paste, mixed paste</td><td>Incomplete adaptation; poor substrate penetration; restricted mass transfer</td></tr>
+      <tr><td>Sparse white initiation</td><td>Dragon fruit paste (Day 1–5)</td><td>Germination and early spread; insufficient aeration/nutrients for consolidation</td></tr>
+    </tbody>
+  </table>
+  <p class="fig-cap"><em>Table 2.</em> Morphological observation categories and their physiological interpretations in <em>A. brasiliensis</em> SSF on fruit peel substrates (Vandenberghe et al., 1999).</p>
+
+  <h3>7.1 Qualitative Growth Score Distribution</h3>
+  <p style="font-size:13.5px; margin-bottom:0.5rem;">Day 10 estimated score per condition (1–5 scale):</p>
+  <div style="margin-bottom:1.5rem;">
+    <div class="score-row"><span style="min-width:170px; font-size:13px;">Pineapple powder</span><div class="score-bar" style="width:100%;"></div><span style="font-size:12px; margin-left:4px;">5</span></div>
+    <div class="score-row"><span style="min-width:170px; font-size:13px;">Pineapple paste</span><div class="score-bar" style="width:86%;"></div><span style="font-size:12px; margin-left:4px;">~4.3</span></div>
+    <div class="score-row"><span style="min-width:170px; font-size:13px;">Pomegranate powder</span><div class="score-bar" style="width:82%;"></div><span style="font-size:12px; margin-left:4px;">~4.1</span></div>
+    <div class="score-row"><span style="min-width:170px; font-size:13px;">Mixed powder</span><div class="score-bar" style="width:70%;"></div><span style="font-size:12px; margin-left:4px;">~3.5</span></div>
+    <div class="score-row"><span style="min-width:170px; font-size:13px;">Pomegranate paste</span><div class="score-bar" style="width:64%;"></div><span style="font-size:12px; margin-left:4px;">~3.2</span></div>
+    <div class="score-row"><span style="min-width:170px; font-size:13px;">Mixed paste</span><div class="score-bar" style="width:50%;"></div><span style="font-size:12px; margin-left:4px;">~2.5</span></div>
+    <div class="score-row"><span style="min-width:170px; font-size:13px;">Dragon fruit powder</span><div class="score-bar" style="width:44%;"></div><span style="font-size:12px; margin-left:4px;">~2.2</span></div>
+    <div class="score-row"><span style="min-width:170px; font-size:13px;">Dragon fruit paste</span><div class="score-bar" style="width:26%;"></div><span style="font-size:12px; margin-left:4px;">~1.3</span></div>
+  </div>
+
+  <h2>8. Starch Supplementation Discussion</h2>
+  <p>Starch appears to have served two roles: a possible physical scaffold for initial hyphal attachment and a delayed carbon reserve once fungal amylases are secreted. The data suggest that starch did not override the dominant effects of peel chemistry and physical form — pineapple remained best, dragon fruit paste remained worst — indicating starch acted as a secondary modulator rather than the primary performance determinant (Pandey, 2003).</p>
+
+  <h2>9. Reasoned Assumptions for <em>Aspergillus niger</em></h2>
+  <p style="font-size:13.5px; color:var(--color-text-secondary); margin-bottom:0.75rem;">Based on the present results, <em>A. niger</em> is expected to outperform <em>A. brasiliensis</em> in citric acid production potential because it is the dominant industrial producer well known for efficient citrate overflow on low-cost agro-residues (Vandenberghe et al., 1999). These projections are reasoned assumptions, not direct conclusions.</p>
+
+  <div class="assumption-card">
+    <h4>🍍 Pineapple substrates</h4>
+    <p><em>A. niger</em> would likely maintain the same favorable ranking and may reach productive maturity earlier. Morphologically, rapid transition from white mycelial growth to dense black-green sporulation is expected on pineapple powder.</p>
+  </div>
+  <div class="assumption-card">
+    <h4>🌺 Pomegranate substrates</h4>
+    <p><em>A. niger</em> may shorten the adaptive lag observed in <em>A. brasiliensis</em> through stronger extracellular enzyme secretion, though this should be attributed to more effective adaptation rather than assumed complete tannin resistance (Rajan et al., 2011). Pomegranate remains a promising but chemically demanding substrate.</p>
+  </div>
+  <div class="assumption-card">
+    <h4>🐉 Dragon fruit substrates</h4>
+    <p>Improved <em>A. niger</em> performance over <em>A. brasiliensis</em> is plausible, particularly in powder form. However, if the main barrier is substrate compaction and poor oxygen transfer, even a superior fungal strain may not fully overcome the delay without physical optimization (grinding, moisture adjustment, bulking agents).</p>
+  </div>
+  <div class="note-box" style="margin-top:0.75rem;">The oft-cited figure of a 20–30% higher output by <em>A. niger</em> should be treated as a testable prediction, not a firm conclusion, as the actual percentage advantage varies with strain, carbon source, trace element profile, pH, and fermentation mode (Max et al., 2010).</div>
+
+  <h2>10. Conclusion</h2>
+  <p>This study demonstrates that tropical fruit peel wastes can serve as meaningful substrates for citric acid-oriented SSF, but performance depends strongly on both physical form and biochemical composition. Powdered substrates consistently outperformed paste forms, confirming that substrate aeration and surface accessibility are major determinants of fungal efficiency in peel-based SSF. Pineapple powder emerged as the most favorable condition; pomegranate and mixed substrates showed delayed but promising behavior consistent with phenolic adaptation; dragon fruit paste was the clearest example of physically constrained growth.</p>
+  <p>Visual morphology — dense dark green growth vs. fuzzy spread — provided a powerful interpretive layer corroborating OD rankings. Together, these results justify <em>A. brasiliensis</em> as a useful screening organism and support cautious projection toward future <em>A. niger</em> optimization trials on these substrates.</p>
+
+  <h3>Future Scope</h3>
+  <p>Priorities include: triplicate experimental design; standard citrate calibration curves; direct pH logging; moisture and residual sugar analysis; and enzyme assays (tannase, pectinase, cellulase, amylase) to clarify the metabolic basis of lag in pomegranate and mixed substrates. Pomegranate powder and mixed powder appear especially worth optimizing, given their strong Day 7 increases suggesting unrealized productivity post-adaptation (Rajan et al., 2011).</p>
+
+  <h2>11. References</h2>
+  <div class="ref-list">
+    <p>Marier, J. R., &amp; Boulet, M. (1958). Direct determination of citric acid in milk with an improved pyridine-acetic anhydride method. <em>Journal of Dairy Science, 41</em>(12), 1683–1692. https://doi.org/10.3168/jds.S0022-0302(58)91524-4</p>
+    <p>Mattey, M. (1992). The production of organic acids. <em>Critical Reviews in Biotechnology, 12</em>(1–2), 87–132. https://doi.org/10.3109/07388559209069189</p>
+    <p>Max, B., Salgado, J. M., Rodríguez, N., Cortés, S., Converti, A., &amp; Domínguez, J. M. (2010). Biotechnological production of citric acid. <em>Brazilian Journal of Microbiology, 41</em>(4), 862–875. https://doi.org/10.1590/S1517-83822010000400005</p>
+    <p>Pandey, A. (2003). Solid-state fermentation. <em>Biochemical Engineering Journal, 13</em>(2–3), 81–84. https://doi.org/10.1016/S1369-703X(02)00121-3</p>
+    <p>Rajan, S., Mahalakshmi, S., Bharathi, R., &amp; Muthuraja, P. (2011). Phenolic compounds in pomegranate (<em>Punica granatum</em>) peel and their inhibitory effects on microbial growth. <em>Journal of Drug Delivery and Therapeutics, 3</em>(4), 52–58. https://jddtonline.info/index.php/jddt/article/view/3487</p>
+    <p>Rodrigues, C., Vandenberghe, L. P. S., Teodoro, J., Oss, J. F., Pandey, A., &amp; Soccol, C. R. (2009). A new alternative to produce citric acid by solid state fermentation from pineapple residues. <em>Acta Scientiarum Technology, 31</em>(1), 9–13. https://doi.org/10.4025/actascitechnol.v31i1.641</p>
+    <p>Vandenberghe, L. P. S., Soccol, C. R., Pandey, A., &amp; Lebeault, J.-M. (1999). Solid-state fermentation for the synthesis of citric acid by <em>Aspergillus niger</em>. <em>Bioresource Technology, 74</em>(2), 175–178. https://doi.org/10.1016/S0960-8524(99)00107-8</p>
+  </div>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<script>
+const labels8 = [
+  'Dragon fruit\nPaste','Dragon fruit\nPowder','Mixed\nPaste','Mixed\nPowder',
+  'Pomegranate\nPaste','Pomegranate\nPowder','Pineapple\nPaste','Pineapple\nPowder'
+];
+const d5 = [0.281,0.540,0.511,0.950,0.702,1.010,1.150,1.803];
+const d7 = [0.290,0.584,0.612,1.212,0.914,1.160,1.110,1.761];
+
+new Chart(document.getElementById('chart1'), {
+  type:'bar',
+  data:{
+    labels:['DF Paste','DF Powder','Mix Paste','Mix Powder','PG Paste','PG Powder','Pine Paste','Pine Powder'],
+    datasets:[
+      {label:'Day 5 OD',data:d5,backgroundColor:'#378ADD',borderWidth:0},
+      {label:'Day 7 OD',data:d7,backgroundColor:'#1D9E75',borderWidth:0}
+    ]
+  },
+  options:{
+    responsive:true,maintainAspectRatio:false,
+    plugins:{legend:{display:false}},
+    scales:{
+      y:{beginAtZero:true,max:2.2,title:{display:true,text:'OD (410 nm)',font:{size:11}}},
+      x:{ticks:{font:{size:10},autoSkip:false,maxRotation:40}}
+    }
+  }
+});
+
+const deltas = d7.map((v,i)=>(v-d5[i]));
+const bgColors = deltas.map(v=>v>=0?'#378ADD':'#D85A30');
+new Chart(document.getElementById('chart2'), {
+  type:'bar',
+  data:{
+    labels:['Mix Powder','PG Paste','PG Powder','Mix Paste','DF Powder','DF Paste','Pine Paste','Pine Powder'],
+    datasets:[{
+      label:'Δ OD',
+      data:[0.262,0.212,0.150,0.101,0.044,0.009,-0.040,-0.042],
+      backgroundColor:['#378ADD','#378ADD','#378ADD','#378ADD','#378ADD','#378ADD','#D85A30','#D85A30'],
+      borderWidth:0
+    }]
+  },
+  options:{
+    indexAxis:'y',responsive:true,maintainAspectRatio:false,
+    plugins:{legend:{display:false}},
+    scales:{
+      x:{title:{display:true,text:'Δ OD (Day 7 − Day 5)',font:{size:11}}},
+      y:{ticks:{font:{size:11}}}
+    }
+  }
+});
+
+const days = [1,2,3,4,5,6,7,8,9,10];
+new Chart(document.getElementById('chart3'), {
+  type:'line',
+  data:{
+    labels:days,
+    datasets:[
+      {label:'Pineapple powder',data:[1,2,3,4.2,5,5,5,5,5,5],borderColor:'#1D9E75',backgroundColor:'transparent',tension:0.4,pointRadius:3,borderWidth:2},
+      {label:'Pomegranate powder',data:[1,1.3,1.7,2.2,2.8,3.4,4.0,4.5,5,5],borderColor:'#378ADD',backgroundColor:'transparent',tension:0.4,pointRadius:3,borderWidth:2,borderDash:[5,3]},
+      {label:'Mixed powder',data:[1,1.2,1.5,1.8,2.3,2.9,3.5,4.0,4.3,4.5],borderColor:'#EF9F27',backgroundColor:'transparent',tension:0.4,pointRadius:3,borderWidth:2,borderDash:[2,2]},
+      {label:'Dragon fruit paste',data:[1,1,1.1,1.1,1.2,1.2,1.2,1.3,1.3,1.3],borderColor:'#D85A30',backgroundColor:'transparent',tension:0.4,pointRadius:3,borderWidth:2,borderDash:[8,4]}
+    ]
+  },
+  options:{
+    responsive:true,maintainAspectRatio:false,
+    plugins:{legend:{position:'top',labels:{font:{size:11},boxWidth:12}}},
+    scales:{
+      y:{min:0,max:5.5,title:{display:true,text:'Growth score (1–5)',font:{size:11}}},
+      x:{title:{display:true,text:'Day',font:{size:11}}}
+    }
+  }
+});
+
+new Chart(document.getElementById('chart4'), {
+  type:'bar',
+  data:{
+    labels:['Dragon fruit','Pineapple','Pomegranate','Mixed'],
+    datasets:[
+      {label:'Paste D5',data:[0.281,1.150,0.702,0.511],backgroundColor:'#5DCAA5',borderWidth:0},
+      {label:'Paste D7',data:[0.290,1.110,0.914,0.612],backgroundColor:'#0F6E56',borderWidth:0},
+      {label:'Powder D5',data:[0.540,1.803,1.010,0.950],backgroundColor:'#85B7EB',borderWidth:0},
+      {label:'Powder D7',data:[0.584,1.761,1.160,1.212],backgroundColor:'#185FA5',borderWidth:0}
+    ]
+  },
+  options:{
+    responsive:true,maintainAspectRatio:false,
+    plugins:{legend:{display:false}},
+    scales:{
+      y:{beginAtZero:true,max:2.2,title:{display:true,text:'OD (410 nm)',font:{size:11}}},
+      x:{ticks:{font:{size:12}}}
+    }
+  }
+});
+</script>
